@@ -2,5 +2,5 @@ Welcome to the Creepypasted: Nextbots wiki!
 
 ![](https://raw.githubusercontent.com/linfoxgamer/nextbot-mod-stuff/main/wiki-images/NEXTBOTS.png)
 
-# SPAWN EGGS
+# Spawn Eggs
 https://github.com/linfoxgamer/nextbot-mod-stuff/wiki/Spawn-Egg-Craftings
